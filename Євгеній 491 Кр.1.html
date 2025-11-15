@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Організація волонтерських програм</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    .result {
+      font-weight: bold;
+      color: #2c3e50;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h3>Підрахунок кількості волонтерів за програмами</h3>
+  <p>Програма "Логістика та доставка": <strong id="logistics"></strong> волонтерів</p>
+  <p>Програма "Допомога в шелтерах": <strong id="shelters"></strong> волонтерів</p>
+  <p>Програма "Онлайн-підтримка та координація": <strong id="online"></strong> волонтерів</p>
+  <p class="result" id="total"></p>
+
+  <script>
+    // Кількість волонтерів у кожній програмі
+    let logisticsVolunteers = 8;
+    let sheltersVolunteers = 12;
+    let onlineVolunteers = 5;
+
+    // Виведення значень у відповідні елементи
+    document.getElementById("logistics").textContent = logisticsVolunteers;
+    document.getElementById("shelters").textContent = sheltersVolunteers;
+    document.getElementById("online").textContent = onlineVolunteers;
+
+    // Загальна кількість волонтерів
+    let total = logisticsVolunteers + sheltersVolunteers + onlineVolunteers;
+
+    alert("Загальна кількість волонтерів у програмах: " + total);
+
+    document.getElementById("total").textContent =
+      "Загальна кількість волонтерів у всіх програмах: " + total;
+  </script>
+</body>
+</html>
